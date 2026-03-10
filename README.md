@@ -1,7 +1,7 @@
 ![Python](https://img.shields.io/badge/Python-3.9-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
-# 🧭 AlgoCompass AI
+# 🧭 AlgoCompass
 ### Personalized DSA Learning Roadmap Generator
 
 **AlgoCompass AI** is an intelligent educational platform designed to help students navigate the complex world of **Data Structures and Algorithms (DSA)**.
