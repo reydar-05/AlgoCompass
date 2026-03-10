@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pandas
+mlxtend
+numpy
+#uvicorn main:app --reload
