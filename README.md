@@ -1,3 +1,6 @@
+![Python](https://img.shields.io/badge/Python-3.9-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 # 🧭 AlgoCompass AI
 ### Personalized DSA Learning Roadmap Generator
 
