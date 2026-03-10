@@ -160,7 +160,7 @@ User authentication is implemented using **JWT (JSON Web Tokens)** with expirati
 
 # 🎓 Author
 
-**Renu G**  
+**Renu Gopu**  
 B.Tech Computer Science  
 SRM Institute of Science and Technology
 
